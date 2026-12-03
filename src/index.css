@@ -17,3 +17,12 @@ button:disabled { opacity: .6; cursor: default; }
 .topbar-user { display: flex; align-items: center; gap: 1rem; font-size: .9rem; color: #475467; }
 .link-button { background: none; color: #2457d6; padding: 0; }
 .content { max-width: 960px; margin: 2rem auto; padding: 0 1.5rem; }
+
+h2 { margin: 0 0 .75rem; font-size: 1.1rem; }
+.hint { font-weight: 400; font-size: .8rem; color: #667085; }
+.switch-link { margin: 1rem 0 0; font-size: .9rem; text-align: center; }
+a { color: #2457d6; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .6rem .5rem; text-align: left; border-bottom: 1px solid #eef0f3; }
+th { font-size: .8rem; color: #667085; font-weight: 500; }
+.num { text-align: right; }
