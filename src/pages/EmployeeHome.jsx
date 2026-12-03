@@ -1,9 +1,10 @@
 import Layout from "../components/Layout";
+import LimitsTable from "../components/LimitsTable";
 
 export default function EmployeeHome() {
   return (
     <Layout title="My claims">
-      <p className="muted">Your limits and claims will appear here.</p>
+      <LimitsTable />
     </Layout>
   );
 }

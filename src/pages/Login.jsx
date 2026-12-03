@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Navigate, useNavigate } from "react-router-dom";
+import { Link, Navigate, useNavigate } from "react-router-dom";
 import { homePathFor, useAuth } from "../auth";
 
 export default function Login() {
@@ -56,6 +56,9 @@ export default function Login() {
           {submitting ? "Logging in…" : "Log in"}
         </button>
       </form>
+      <p className="muted switch-link">
+        New employee? <Link to="/signup">Sign up</Link>
+      </p>
     </div>
   );
 }

@@ -4,6 +4,7 @@ import RequireRole from "./components/RequireRole";
 import AdminHome from "./pages/AdminHome";
 import EmployeeHome from "./pages/EmployeeHome";
 import Login from "./pages/Login";
+import Signup from "./pages/Signup";
 
 function Landing() {
   const { user, loading } = useAuth();
@@ -15,6 +16,7 @@ export default function App() {
   return (
     <Routes>
       <Route path="/login" element={<Login />} />
+      <Route path="/signup" element={<Signup />} />
       <Route path="/employee" element={<RequireRole role="employee"><EmployeeHome /></RequireRole>} />
       <Route path="/admin" element={<RequireRole role="admin"><AdminHome /></RequireRole>} />
       <Route path="*" element={<Landing />} />
